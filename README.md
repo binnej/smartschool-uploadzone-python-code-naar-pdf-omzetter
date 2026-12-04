@@ -2,7 +2,7 @@
 
 Een enkel HTML-bestand dat een zip met leerlinginzendingen (bijvoorbeeld een export van de uploadzone in Smartschool) omzet naar **één PDF om af te drukken en na te kijken**. Per leerling krijg je een titelblad met naam en klas, gevolgd door al zijn of haar bestanden.
 
-Probeer het uit via deze link: [ss_upload_zone_txt_naar_pdf]([https://example.com](https://binnej.github.io/smartschool-uploadzone-python-code-naar-pdf-omzetter/ss_upload_zone_txt_naar_pdf.html)
+Probeer het uit via deze link: [ss_upload_zone_txt_naar_pdf](https://binnej.github.io/smartschool-uploadzone-python-code-naar-pdf-omzetter/ss_upload_zone_txt_naar_pdf.html)
 
 > **Opmerking over de herkomst:** de code van dit programma is geschreven door een AI: Claude Sonnet 5.5 (Anthropic), in opdracht en onder begeleiding van de eigenaar van deze repository.
 
