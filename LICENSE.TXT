@@ -1,1 +1,39 @@
+Python-bestanden naar PDF (ss_uploads_to_pdf.html)
+Copyright (c) 2026 Binnej
+
+Dit werk is gelicentieerd onder de Creative Commons
+Naamsvermelding-NietCommercieel 4.0 Internationaal licentie (CC BY-NC 4.0).
+
+De volledige, juridisch bindende licentietekst vind je hier:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.nl
+(Engelse versie: https://creativecommons.org/licenses/by-nc/4.0/legalcode)
+
+Samenvatting in gewone taal (geen vervanging van de volledige tekst):
+
+  Je mag
+    - de software kopiëren, gebruiken en verspreiden;
+    - de software aanpassen en er op verder bouwen.
+
+  Onder deze voorwaarden
+    - Naamsvermelding: vermeld de oorspronkelijke maker ([binnej),
+      geef een link naar de oorspronkelijke bron en naar deze licentie, en
+      geef aan als je wijzigingen hebt aangebracht.
+    - Niet commercieel: je mag de software niet gebruiken voor commerciële
+      doeleinden, dus niet met als hoofddoel commercieel voordeel of een
+      geldelijke vergoeding (bijvoorbeeld verkopen, of aanbieden als betaalde
+      dienst of product). Gebruik in het onderwijs, door leerkrachten en
+      scholen, valt hier niet onder.
+
+Opmerking over de herkomst: de code is geschreven door een AI (Claude Sonnet 5.5,
+Anthropic), in opdracht en onder begeleiding van de maker.
+
+Bibliotheken van derden
+-----------------------
+Het HTML-bestand bevat de volgende bibliotheken. Daarvoor geldt deze licentie
+NIET; ze behouden hun eigen licentie en copyrightvermeldingen, die in het
+bestand bewaard moeten blijven:
+  - JSZip 3.10.1 (MIT of GPLv3), https://stuk.github.io/jszip/
+  - jsPDF 2.5.2 (MIT), https://github.com/parallax/jsPDF
+
+Deze software wordt geleverd zoals ze is, zonder enige garantie.
 
